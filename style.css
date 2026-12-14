@@ -4,7 +4,7 @@
 html{font-size:clamp(16px,.85rem + .35vw,20px)}
 body{font-family:Jost,sans-serif;color:var(--text);background:var(--bg);transition:background-color .3s,color .3s;font-size:1rem;line-height:1.5}
 a{color:#f05454}
-.main{display:flex;flex-direction:column}
+.main{display:flex;flex-direction:column;overflow-x:clip}
 
 #loading{height:100vh}
 #loading div{width:40px;margin:auto;padding-top:40vh}
